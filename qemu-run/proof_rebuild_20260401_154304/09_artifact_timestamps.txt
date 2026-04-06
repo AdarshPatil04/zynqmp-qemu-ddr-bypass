@@ -1,0 +1,4 @@
+2026-03-31 14:46:27.449279612 +0530 /home/adarshpatil04/workspace/boot/BOOT.BIN
+2026-03-31 09:05:14.265433674 +0530 /home/adarshpatil04/workspace/boot/fsbl.elf
+2026-04-01 15:16:19.473715707 +0530 /home/adarshpatil04/workspace/qemu-run/flash_parallel_lo.bin
+2026-04-01 15:16:20.113760315 +0530 /home/adarshpatil04/workspace/qemu-run/flash_parallel_hi.bin

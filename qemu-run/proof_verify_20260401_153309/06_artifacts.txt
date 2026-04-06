@@ -1,0 +1,4 @@
+-rw-rw-r-- 1 adarshpatil04 adarshpatil04 317K Mar 31 14:46 /home/adarshpatil04/workspace/boot/BOOT.BIN
+-rwxrwxr-x 1 adarshpatil04 adarshpatil04 595K Mar 31 09:05 /home/adarshpatil04/workspace/boot/fsbl.elf
+-rw-rw-r-- 1 adarshpatil04 adarshpatil04  64M Apr  1 15:16 /home/adarshpatil04/workspace/qemu-run/flash_parallel_hi.bin
+-rw-rw-r-- 1 adarshpatil04 adarshpatil04  64M Apr  1 15:16 /home/adarshpatil04/workspace/qemu-run/flash_parallel_lo.bin

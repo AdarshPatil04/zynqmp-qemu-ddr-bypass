@@ -1,0 +1,4 @@
+hw/arm/arm_generic_fdt.c
+hw/arm/xlnx-zcu102.c
+hw/core/fdt_generic_devices_zynqmp.c
+hw/misc/meson.build

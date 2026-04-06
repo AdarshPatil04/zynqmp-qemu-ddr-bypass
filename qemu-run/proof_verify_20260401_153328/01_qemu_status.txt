@@ -1,0 +1,9 @@
+## xlnx_rel_v2025.2...origin/xlnx_rel_v2025.2
+ M hw/arm/arm_generic_fdt.c
+ M hw/arm/xlnx-zcu102.c
+ M hw/core/fdt_generic_devices_zynqmp.c
+ M hw/misc/meson.build
+?? hw/arm/xlnx-zynqmp.c.save
+?? hw/misc/xlnx-versal-rsa-stub.c
+?? hw/misc/zynqmp_dummy_periph.c
+?? hw/misc/zynqmp_pll_stub.c

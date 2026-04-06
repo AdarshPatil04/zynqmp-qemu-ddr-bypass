@@ -1,0 +1,478 @@
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:18:#undef CRL_APB_RPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:19:#define CRL_APB_RPLL_CTRL_OFFSET                                                   0XFF5E0030
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:20:#undef CRL_APB_RPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:21:#define CRL_APB_RPLL_CTRL_OFFSET                                                   0XFF5E0030
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:22:#undef CRL_APB_RPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:23:#define CRL_APB_RPLL_CTRL_OFFSET                                                   0XFF5E0030
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:24:#undef CRL_APB_RPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:25:#define CRL_APB_RPLL_CTRL_OFFSET                                                   0XFF5E0030
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:26:#undef CRL_APB_RPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:27:#define CRL_APB_RPLL_CTRL_OFFSET                                                   0XFF5E0030
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:34:#undef CRL_APB_IOPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:35:#define CRL_APB_IOPLL_CTRL_OFFSET                                                  0XFF5E0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:36:#undef CRL_APB_IOPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:37:#define CRL_APB_IOPLL_CTRL_OFFSET                                                  0XFF5E0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38:#undef CRL_APB_IOPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:39:#define CRL_APB_IOPLL_CTRL_OFFSET                                                  0XFF5E0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:40:#undef CRL_APB_IOPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:41:#define CRL_APB_IOPLL_CTRL_OFFSET                                                  0XFF5E0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:42:#undef CRL_APB_IOPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:43:#define CRL_APB_IOPLL_CTRL_OFFSET                                                  0XFF5E0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:48:#undef CRF_APB_APLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:49:#define CRF_APB_APLL_CTRL_OFFSET                                                   0XFD1A0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:50:#undef CRF_APB_APLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:51:#define CRF_APB_APLL_CTRL_OFFSET                                                   0XFD1A0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:52:#undef CRF_APB_APLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:53:#define CRF_APB_APLL_CTRL_OFFSET                                                   0XFD1A0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:54:#undef CRF_APB_APLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:55:#define CRF_APB_APLL_CTRL_OFFSET                                                   0XFD1A0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:56:#undef CRF_APB_APLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:57:#define CRF_APB_APLL_CTRL_OFFSET                                                   0XFD1A0020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:62:#undef CRF_APB_DPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:63:#define CRF_APB_DPLL_CTRL_OFFSET                                                   0XFD1A002C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:64:#undef CRF_APB_DPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:65:#define CRF_APB_DPLL_CTRL_OFFSET                                                   0XFD1A002C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:66:#undef CRF_APB_DPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:67:#define CRF_APB_DPLL_CTRL_OFFSET                                                   0XFD1A002C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:68:#undef CRF_APB_DPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:69:#define CRF_APB_DPLL_CTRL_OFFSET                                                   0XFD1A002C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:70:#undef CRF_APB_DPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:71:#define CRF_APB_DPLL_CTRL_OFFSET                                                   0XFD1A002C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:76:#undef CRF_APB_VPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:77:#define CRF_APB_VPLL_CTRL_OFFSET                                                   0XFD1A0038
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:78:#undef CRF_APB_VPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:79:#define CRF_APB_VPLL_CTRL_OFFSET                                                   0XFD1A0038
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:80:#undef CRF_APB_VPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:81:#define CRF_APB_VPLL_CTRL_OFFSET                                                   0XFD1A0038
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:82:#undef CRF_APB_VPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:83:#define CRF_APB_VPLL_CTRL_OFFSET                                                   0XFD1A0038
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:84:#undef CRF_APB_VPLL_CTRL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:85:#define CRF_APB_VPLL_CTRL_OFFSET                                                   0XFD1A0038
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:216:#define CRL_APB_PLL_STATUS_OFFSET                                                  0XFF5E0040
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:410:#define CRL_APB_PLL_STATUS_OFFSET                                                  0XFF5E0040
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:562:#define CRF_APB_PLL_STATUS_OFFSET                                                  0XFD1A0044
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:714:#define CRF_APB_PLL_STATUS_OFFSET                                                  0XFD1A0044
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:866:#define CRF_APB_PLL_STATUS_OFFSET                                                  0XFD1A0044
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2387:#undef DDRC_MSTR_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2388:#define DDRC_MSTR_OFFSET                                                           0XFD070000
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2389:#undef DDRC_MRCTRL0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2390:#define DDRC_MRCTRL0_OFFSET                                                        0XFD070010
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2391:#undef DDRC_DERATEEN_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2392:#define DDRC_DERATEEN_OFFSET                                                       0XFD070020
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2393:#undef DDRC_DERATEINT_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2394:#define DDRC_DERATEINT_OFFSET                                                      0XFD070024
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2395:#undef DDRC_PWRCTL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2396:#define DDRC_PWRCTL_OFFSET                                                         0XFD070030
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2397:#undef DDRC_PWRTMG_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2398:#define DDRC_PWRTMG_OFFSET                                                         0XFD070034
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2399:#undef DDRC_RFSHCTL0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2400:#define DDRC_RFSHCTL0_OFFSET                                                       0XFD070050
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2401:#undef DDRC_RFSHCTL1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2402:#define DDRC_RFSHCTL1_OFFSET                                                       0XFD070054
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2403:#undef DDRC_RFSHCTL3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2404:#define DDRC_RFSHCTL3_OFFSET                                                       0XFD070060
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2405:#undef DDRC_RFSHTMG_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2406:#define DDRC_RFSHTMG_OFFSET                                                        0XFD070064
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2407:#undef DDRC_ECCCFG0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2408:#define DDRC_ECCCFG0_OFFSET                                                        0XFD070070
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2409:#undef DDRC_ECCCFG1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2410:#define DDRC_ECCCFG1_OFFSET                                                        0XFD070074
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2411:#undef DDRC_CRCPARCTL1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2412:#define DDRC_CRCPARCTL1_OFFSET                                                     0XFD0700C4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2413:#undef DDRC_CRCPARCTL2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2414:#define DDRC_CRCPARCTL2_OFFSET                                                     0XFD0700C8
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2415:#undef DDRC_INIT0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2416:#define DDRC_INIT0_OFFSET                                                          0XFD0700D0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2417:#undef DDRC_INIT1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2418:#define DDRC_INIT1_OFFSET                                                          0XFD0700D4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2419:#undef DDRC_INIT2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2420:#define DDRC_INIT2_OFFSET                                                          0XFD0700D8
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2421:#undef DDRC_INIT3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2422:#define DDRC_INIT3_OFFSET                                                          0XFD0700DC
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2423:#undef DDRC_INIT4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2424:#define DDRC_INIT4_OFFSET                                                          0XFD0700E0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2425:#undef DDRC_INIT5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2426:#define DDRC_INIT5_OFFSET                                                          0XFD0700E4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2427:#undef DDRC_INIT6_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2428:#define DDRC_INIT6_OFFSET                                                          0XFD0700E8
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2429:#undef DDRC_INIT7_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2430:#define DDRC_INIT7_OFFSET                                                          0XFD0700EC
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2431:#undef DDRC_DIMMCTL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2432:#define DDRC_DIMMCTL_OFFSET                                                        0XFD0700F0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2433:#undef DDRC_RANKCTL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2434:#define DDRC_RANKCTL_OFFSET                                                        0XFD0700F4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2435:#undef DDRC_DRAMTMG0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2436:#define DDRC_DRAMTMG0_OFFSET                                                       0XFD070100
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2437:#undef DDRC_DRAMTMG1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2438:#define DDRC_DRAMTMG1_OFFSET                                                       0XFD070104
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2439:#undef DDRC_DRAMTMG2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2440:#define DDRC_DRAMTMG2_OFFSET                                                       0XFD070108
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2441:#undef DDRC_DRAMTMG3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2442:#define DDRC_DRAMTMG3_OFFSET                                                       0XFD07010C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2443:#undef DDRC_DRAMTMG4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2444:#define DDRC_DRAMTMG4_OFFSET                                                       0XFD070110
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2445:#undef DDRC_DRAMTMG5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2446:#define DDRC_DRAMTMG5_OFFSET                                                       0XFD070114
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2447:#undef DDRC_DRAMTMG6_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2448:#define DDRC_DRAMTMG6_OFFSET                                                       0XFD070118
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2449:#undef DDRC_DRAMTMG7_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2450:#define DDRC_DRAMTMG7_OFFSET                                                       0XFD07011C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2451:#undef DDRC_DRAMTMG8_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2452:#define DDRC_DRAMTMG8_OFFSET                                                       0XFD070120
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2453:#undef DDRC_DRAMTMG9_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2454:#define DDRC_DRAMTMG9_OFFSET                                                       0XFD070124
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2455:#undef DDRC_DRAMTMG11_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2456:#define DDRC_DRAMTMG11_OFFSET                                                      0XFD07012C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2457:#undef DDRC_DRAMTMG12_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2458:#define DDRC_DRAMTMG12_OFFSET                                                      0XFD070130
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2459:#undef DDRC_ZQCTL0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2460:#define DDRC_ZQCTL0_OFFSET                                                         0XFD070180
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2461:#undef DDRC_ZQCTL1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2462:#define DDRC_ZQCTL1_OFFSET                                                         0XFD070184
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2463:#undef DDRC_DFITMG0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2464:#define DDRC_DFITMG0_OFFSET                                                        0XFD070190
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2465:#undef DDRC_DFITMG1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2466:#define DDRC_DFITMG1_OFFSET                                                        0XFD070194
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2467:#undef DDRC_DFILPCFG0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2468:#define DDRC_DFILPCFG0_OFFSET                                                      0XFD070198
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2469:#undef DDRC_DFILPCFG1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2470:#define DDRC_DFILPCFG1_OFFSET                                                      0XFD07019C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2471:#undef DDRC_DFIUPD0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2472:#define DDRC_DFIUPD0_OFFSET                                                        0XFD0701A0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2473:#undef DDRC_DFIUPD1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2474:#define DDRC_DFIUPD1_OFFSET                                                        0XFD0701A4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2475:#undef DDRC_DFIMISC_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2476:#define DDRC_DFIMISC_OFFSET                                                        0XFD0701B0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2477:#undef DDRC_DFITMG2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2478:#define DDRC_DFITMG2_OFFSET                                                        0XFD0701B4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2479:#undef DDRC_DBICTL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2480:#define DDRC_DBICTL_OFFSET                                                         0XFD0701C0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2481:#undef DDRC_ADDRMAP0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2482:#define DDRC_ADDRMAP0_OFFSET                                                       0XFD070200
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2483:#undef DDRC_ADDRMAP1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2484:#define DDRC_ADDRMAP1_OFFSET                                                       0XFD070204
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2485:#undef DDRC_ADDRMAP2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2486:#define DDRC_ADDRMAP2_OFFSET                                                       0XFD070208
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2487:#undef DDRC_ADDRMAP3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2488:#define DDRC_ADDRMAP3_OFFSET                                                       0XFD07020C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2489:#undef DDRC_ADDRMAP4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2490:#define DDRC_ADDRMAP4_OFFSET                                                       0XFD070210
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2491:#undef DDRC_ADDRMAP5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2492:#define DDRC_ADDRMAP5_OFFSET                                                       0XFD070214
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2493:#undef DDRC_ADDRMAP6_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2494:#define DDRC_ADDRMAP6_OFFSET                                                       0XFD070218
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2495:#undef DDRC_ADDRMAP7_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2496:#define DDRC_ADDRMAP7_OFFSET                                                       0XFD07021C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2497:#undef DDRC_ADDRMAP8_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2498:#define DDRC_ADDRMAP8_OFFSET                                                       0XFD070220
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2499:#undef DDRC_ADDRMAP9_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2500:#define DDRC_ADDRMAP9_OFFSET                                                       0XFD070224
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2501:#undef DDRC_ADDRMAP10_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2502:#define DDRC_ADDRMAP10_OFFSET                                                      0XFD070228
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2503:#undef DDRC_ADDRMAP11_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2504:#define DDRC_ADDRMAP11_OFFSET                                                      0XFD07022C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2505:#undef DDRC_ODTCFG_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2506:#define DDRC_ODTCFG_OFFSET                                                         0XFD070240
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2507:#undef DDRC_ODTMAP_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2508:#define DDRC_ODTMAP_OFFSET                                                         0XFD070244
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2509:#undef DDRC_SCHED_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2510:#define DDRC_SCHED_OFFSET                                                          0XFD070250
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2511:#undef DDRC_PERFLPR1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2512:#define DDRC_PERFLPR1_OFFSET                                                       0XFD070264
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2513:#undef DDRC_PERFWR1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2514:#define DDRC_PERFWR1_OFFSET                                                        0XFD07026C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2515:#undef DDRC_DQMAP0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2516:#define DDRC_DQMAP0_OFFSET                                                         0XFD070280
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2517:#undef DDRC_DQMAP1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2518:#define DDRC_DQMAP1_OFFSET                                                         0XFD070284
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2519:#undef DDRC_DQMAP2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2520:#define DDRC_DQMAP2_OFFSET                                                         0XFD070288
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2521:#undef DDRC_DQMAP3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2522:#define DDRC_DQMAP3_OFFSET                                                         0XFD07028C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2523:#undef DDRC_DQMAP4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2524:#define DDRC_DQMAP4_OFFSET                                                         0XFD070290
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2525:#undef DDRC_DQMAP5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2526:#define DDRC_DQMAP5_OFFSET                                                         0XFD070294
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2527:#undef DDRC_DBG0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2528:#define DDRC_DBG0_OFFSET                                                           0XFD070300
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2529:#undef DDRC_DBGCMD_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2530:#define DDRC_DBGCMD_OFFSET                                                         0XFD07030C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2531:#undef DDRC_SWCTL_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2532:#define DDRC_SWCTL_OFFSET                                                          0XFD070320
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2533:#undef DDRC_PCCFG_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2534:#define DDRC_PCCFG_OFFSET                                                          0XFD070400
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2535:#undef DDRC_PCFGR_0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2536:#define DDRC_PCFGR_0_OFFSET                                                        0XFD070404
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2537:#undef DDRC_PCFGW_0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2538:#define DDRC_PCFGW_0_OFFSET                                                        0XFD070408
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2539:#undef DDRC_PCTRL_0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2540:#define DDRC_PCTRL_0_OFFSET                                                        0XFD070490
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2541:#undef DDRC_PCFGQOS0_0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2542:#define DDRC_PCFGQOS0_0_OFFSET                                                     0XFD070494
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2543:#undef DDRC_PCFGQOS1_0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2544:#define DDRC_PCFGQOS1_0_OFFSET                                                     0XFD070498
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2545:#undef DDRC_PCFGR_1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2546:#define DDRC_PCFGR_1_OFFSET                                                        0XFD0704B4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2547:#undef DDRC_PCFGW_1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2548:#define DDRC_PCFGW_1_OFFSET                                                        0XFD0704B8
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2549:#undef DDRC_PCTRL_1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2550:#define DDRC_PCTRL_1_OFFSET                                                        0XFD070540
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2551:#undef DDRC_PCFGQOS0_1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2552:#define DDRC_PCFGQOS0_1_OFFSET                                                     0XFD070544
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2553:#undef DDRC_PCFGQOS1_1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2554:#define DDRC_PCFGQOS1_1_OFFSET                                                     0XFD070548
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2555:#undef DDRC_PCFGR_2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2556:#define DDRC_PCFGR_2_OFFSET                                                        0XFD070564
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2557:#undef DDRC_PCFGW_2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2558:#define DDRC_PCFGW_2_OFFSET                                                        0XFD070568
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2559:#undef DDRC_PCTRL_2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2560:#define DDRC_PCTRL_2_OFFSET                                                        0XFD0705F0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2561:#undef DDRC_PCFGQOS0_2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2562:#define DDRC_PCFGQOS0_2_OFFSET                                                     0XFD0705F4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2563:#undef DDRC_PCFGQOS1_2_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2564:#define DDRC_PCFGQOS1_2_OFFSET                                                     0XFD0705F8
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2565:#undef DDRC_PCFGR_3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2566:#define DDRC_PCFGR_3_OFFSET                                                        0XFD070614
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2567:#undef DDRC_PCFGW_3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2568:#define DDRC_PCFGW_3_OFFSET                                                        0XFD070618
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2569:#undef DDRC_PCTRL_3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2570:#define DDRC_PCTRL_3_OFFSET                                                        0XFD0706A0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2571:#undef DDRC_PCFGQOS0_3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2572:#define DDRC_PCFGQOS0_3_OFFSET                                                     0XFD0706A4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2573:#undef DDRC_PCFGQOS1_3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2574:#define DDRC_PCFGQOS1_3_OFFSET                                                     0XFD0706A8
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2575:#undef DDRC_PCFGWQOS0_3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2576:#define DDRC_PCFGWQOS0_3_OFFSET                                                    0XFD0706AC
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2577:#undef DDRC_PCFGWQOS1_3_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2578:#define DDRC_PCFGWQOS1_3_OFFSET                                                    0XFD0706B0
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2579:#undef DDRC_PCFGR_4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2580:#define DDRC_PCFGR_4_OFFSET                                                        0XFD0706C4
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2581:#undef DDRC_PCFGW_4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2582:#define DDRC_PCFGW_4_OFFSET                                                        0XFD0706C8
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2583:#undef DDRC_PCTRL_4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2584:#define DDRC_PCTRL_4_OFFSET                                                        0XFD070750
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2585:#undef DDRC_PCFGQOS0_4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2586:#define DDRC_PCFGQOS0_4_OFFSET                                                     0XFD070754
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2587:#undef DDRC_PCFGQOS1_4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2588:#define DDRC_PCFGQOS1_4_OFFSET                                                     0XFD070758
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2589:#undef DDRC_PCFGWQOS0_4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2590:#define DDRC_PCFGWQOS0_4_OFFSET                                                    0XFD07075C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2591:#undef DDRC_PCFGWQOS1_4_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2592:#define DDRC_PCFGWQOS1_4_OFFSET                                                    0XFD070760
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2593:#undef DDRC_PCFGR_5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2594:#define DDRC_PCFGR_5_OFFSET                                                        0XFD070774
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2595:#undef DDRC_PCFGW_5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2596:#define DDRC_PCFGW_5_OFFSET                                                        0XFD070778
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2597:#undef DDRC_PCTRL_5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2598:#define DDRC_PCTRL_5_OFFSET                                                        0XFD070800
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2599:#undef DDRC_PCFGQOS0_5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2600:#define DDRC_PCFGQOS0_5_OFFSET                                                     0XFD070804
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2601:#undef DDRC_PCFGQOS1_5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2602:#define DDRC_PCFGQOS1_5_OFFSET                                                     0XFD070808
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2603:#undef DDRC_PCFGWQOS0_5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2604:#define DDRC_PCFGWQOS0_5_OFFSET                                                    0XFD07080C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2605:#undef DDRC_PCFGWQOS1_5_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2606:#define DDRC_PCFGWQOS1_5_OFFSET                                                    0XFD070810
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2607:#undef DDRC_SARBASE0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2608:#define DDRC_SARBASE0_OFFSET                                                       0XFD070F04
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2609:#undef DDRC_SARSIZE0_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2610:#define DDRC_SARSIZE0_OFFSET                                                       0XFD070F08
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2611:#undef DDRC_SARBASE1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2612:#define DDRC_SARBASE1_OFFSET                                                       0XFD070F0C
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2613:#undef DDRC_SARSIZE1_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2614:#define DDRC_SARSIZE1_OFFSET                                                       0XFD070F10
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2615:#undef DDRC_DFITMG0_SHADOW_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:2616:#define DDRC_DFITMG0_SHADOW_OFFSET                                                 0XFD072190
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38349:#undef PMU_GLOBAL_REQ_PWRUP_INT_EN_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38350:#define PMU_GLOBAL_REQ_PWRUP_INT_EN_OFFSET                                         0XFFD80118
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38351:#undef PMU_GLOBAL_REQ_PWRUP_TRIG_OFFSET 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38352:#define PMU_GLOBAL_REQ_PWRUP_TRIG_OFFSET                                           0XFFD80120
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38357:#undef PMU_GLOBAL_REQ_PWRUP_INT_EN_PL_DEFVAL 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38358:#undef PMU_GLOBAL_REQ_PWRUP_INT_EN_PL_SHIFT 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38359:#undef PMU_GLOBAL_REQ_PWRUP_INT_EN_PL_MASK 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38360:#define PMU_GLOBAL_REQ_PWRUP_INT_EN_PL_DEFVAL                  0x00000000
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38361:#define PMU_GLOBAL_REQ_PWRUP_INT_EN_PL_SHIFT                   23
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38362:#define PMU_GLOBAL_REQ_PWRUP_INT_EN_PL_MASK                    0x00800000U
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38367:#undef PMU_GLOBAL_REQ_PWRUP_TRIG_PL_DEFVAL 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38368:#undef PMU_GLOBAL_REQ_PWRUP_TRIG_PL_SHIFT 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38369:#undef PMU_GLOBAL_REQ_PWRUP_TRIG_PL_MASK 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38370:#define PMU_GLOBAL_REQ_PWRUP_TRIG_PL_DEFVAL                    0x00000000
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38371:#define PMU_GLOBAL_REQ_PWRUP_TRIG_PL_SHIFT                     23
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38372:#define PMU_GLOBAL_REQ_PWRUP_TRIG_PL_MASK                      0x00800000U
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38377:#undef PMU_GLOBAL_REQ_PWRUP_STATUS_PL_DEFVAL 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38378:#undef PMU_GLOBAL_REQ_PWRUP_STATUS_PL_SHIFT 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38379:#undef PMU_GLOBAL_REQ_PWRUP_STATUS_PL_MASK 
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38380:#define PMU_GLOBAL_REQ_PWRUP_STATUS_PL_DEFVAL                  0x00000000
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38381:#define PMU_GLOBAL_REQ_PWRUP_STATUS_PL_SHIFT                   23
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38382:#define PMU_GLOBAL_REQ_PWRUP_STATUS_PL_MASK                    0x00800000U
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.h:38383:#define PMU_GLOBAL_REQ_PWRUP_STATUS_OFFSET                                         0XFFD80110
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:126:	PSU_Mask_Write(CRL_APB_RPLL_CTRL_OFFSET, 0x00717F00U, 0x00012D00U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:144:	PSU_Mask_Write(CRL_APB_RPLL_CTRL_OFFSET, 0x00000008U, 0x00000008U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:160:	PSU_Mask_Write(CRL_APB_RPLL_CTRL_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:176:	PSU_Mask_Write(CRL_APB_RPLL_CTRL_OFFSET, 0x00000001U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:189:	mask_poll(CRL_APB_PLL_STATUS_OFFSET, 0x00000002U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:208:	PSU_Mask_Write(CRL_APB_RPLL_CTRL_OFFSET, 0x00000008U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:304:	PSU_Mask_Write(CRL_APB_IOPLL_CTRL_OFFSET, 0x00717F00U, 0x00015A00U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:322:	PSU_Mask_Write(CRL_APB_IOPLL_CTRL_OFFSET, 0x00000008U, 0x00000008U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:338:	PSU_Mask_Write(CRL_APB_IOPLL_CTRL_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:354:	PSU_Mask_Write(CRL_APB_IOPLL_CTRL_OFFSET, 0x00000001U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:367:	mask_poll(CRL_APB_PLL_STATUS_OFFSET, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:386:	PSU_Mask_Write(CRL_APB_IOPLL_CTRL_OFFSET, 0x00000008U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:454:	PSU_Mask_Write(CRF_APB_APLL_CTRL_OFFSET, 0x00717F00U, 0x00014800U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:472:	PSU_Mask_Write(CRF_APB_APLL_CTRL_OFFSET, 0x00000008U, 0x00000008U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:488:	PSU_Mask_Write(CRF_APB_APLL_CTRL_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:504:	PSU_Mask_Write(CRF_APB_APLL_CTRL_OFFSET, 0x00000001U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:517:	mask_poll(CRF_APB_PLL_STATUS_OFFSET, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:536:	PSU_Mask_Write(CRF_APB_APLL_CTRL_OFFSET, 0x00000008U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:604:	PSU_Mask_Write(CRF_APB_DPLL_CTRL_OFFSET, 0x00717F00U, 0x00014000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:622:	PSU_Mask_Write(CRF_APB_DPLL_CTRL_OFFSET, 0x00000008U, 0x00000008U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:641:	PSU_Mask_Write(CRF_APB_DPLL_CTRL_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:657:	PSU_Mask_Write(CRF_APB_DPLL_CTRL_OFFSET, 0x00000001U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:670:	mask_poll(CRF_APB_PLL_STATUS_OFFSET, 0x00000002U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:689:	PSU_Mask_Write(CRF_APB_DPLL_CTRL_OFFSET, 0x00000008U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:754:	PSU_Mask_Write(CRF_APB_VPLL_CTRL_OFFSET, 0x00717F00U, 0x00015A00U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:772:	PSU_Mask_Write(CRF_APB_VPLL_CTRL_OFFSET, 0x00000008U, 0x00000008U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:788:	PSU_Mask_Write(CRF_APB_VPLL_CTRL_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:804:	PSU_Mask_Write(CRF_APB_VPLL_CTRL_OFFSET, 0x00000001U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:817:	mask_poll(CRF_APB_PLL_STATUS_OFFSET, 0x00000004U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:836:	PSU_Mask_Write(CRF_APB_VPLL_CTRL_OFFSET, 0x00000008U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:1874:	PSU_Mask_Write(DDRC_MSTR_OFFSET, 0xE30FBE3DU, 0x41040010U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:1936:	PSU_Mask_Write(DDRC_MRCTRL0_OFFSET, 0x8000F03FU, 0x00000030U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:1970:	PSU_Mask_Write(DDRC_DERATEEN_OFFSET, 0x000003F3U, 0x00000200U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:1984:	PSU_Mask_Write(DDRC_DERATEINT_OFFSET, 0xFFFFFFFFU, 0x00800000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2046:	PSU_Mask_Write(DDRC_PWRCTL_OFFSET, 0x0000007FU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2073:	PSU_Mask_Write(DDRC_PWRTMG_OFFSET, 0x00FFFF1FU, 0x00408410U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2131:	PSU_Mask_Write(DDRC_RFSHCTL0_OFFSET, 0x00F1F1F4U, 0x00210000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2152:	PSU_Mask_Write(DDRC_RFSHCTL1_OFFSET, 0x0FFF0FFFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2186:	PSU_Mask_Write(DDRC_RFSHCTL3_OFFSET, 0x00000073U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2229:	PSU_Mask_Write(DDRC_RFSHTMG_OFFSET, 0x0FFF83FFU, 0x0081808BU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2246:	PSU_Mask_Write(DDRC_ECCCFG0_OFFSET, 0x00000017U, 0x00000010U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2264:	PSU_Mask_Write(DDRC_ECCCFG1_OFFSET, 0x00000003U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2329:	PSU_Mask_Write(DDRC_CRCPARCTL1_OFFSET, 0x3F000391U, 0x10000200U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2387:	PSU_Mask_Write(DDRC_CRCPARCTL2_OFFSET, 0x01FF1F3FU, 0x0040051FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2423:	PSU_Mask_Write(DDRC_INIT0_OFFSET, 0xC3FF0FFFU, 0x00020106U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2448:	PSU_Mask_Write(DDRC_INIT1_OFFSET, 0x01FF7F0FU, 0x00020000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2466:	PSU_Mask_Write(DDRC_INIT2_OFFSET, 0x0000FF0FU, 0x00002305U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2489:	PSU_Mask_Write(DDRC_INIT3_OFFSET, 0xFFFFFFFFU, 0x07300301U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2508:	PSU_Mask_Write(DDRC_INIT4_OFFSET, 0xFFFFFFFFU, 0x00200200U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2528:	PSU_Mask_Write(DDRC_INIT5_OFFSET, 0x00FF03FFU, 0x00210004U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2545:	PSU_Mask_Write(DDRC_INIT6_OFFSET, 0xFFFFFFFFU, 0x000006C0U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2558:	PSU_Mask_Write(DDRC_INIT7_OFFSET, 0xFFFF0000U, 0x08190000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2636:	PSU_Mask_Write(DDRC_DIMMCTL_OFFSET, 0x0000003FU, 0x00000010U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2697:	PSU_Mask_Write(DDRC_RANKCTL_OFFSET, 0x00000FFFU, 0x0000066FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2741:	PSU_Mask_Write(DDRC_DRAMTMG0_OFFSET, 0x7F3F7F3FU, 0x11102412U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2773:	PSU_Mask_Write(DDRC_DRAMTMG1_OFFSET, 0x001F1F7FU, 0x0004041AU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2835:	PSU_Mask_Write(DDRC_DRAMTMG2_OFFSET, 0x3F3F3F3FU, 0x0708060DU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2869:	PSU_Mask_Write(DDRC_DRAMTMG3_OFFSET, 0x3FF3F3FFU, 0x0050400CU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2906:	PSU_Mask_Write(DDRC_DRAMTMG4_OFFSET, 0x1F0F0F1FU, 0x08030309U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2947:	PSU_Mask_Write(DDRC_DRAMTMG5_OFFSET, 0x0F0F3F1FU, 0x06060403U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:2981:	PSU_Mask_Write(DDRC_DRAMTMG6_OFFSET, 0x0F0F000FU, 0x01010004U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3006:	PSU_Mask_Write(DDRC_DRAMTMG7_OFFSET, 0x00000F0FU, 0x00000606U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3041:	PSU_Mask_Write(DDRC_DRAMTMG8_OFFSET, 0x7F7F7F7FU, 0x03030D06U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3079:	PSU_Mask_Write(DDRC_DRAMTMG9_OFFSET, 0x40070F3FU, 0x0002020BU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3111:	PSU_Mask_Write(DDRC_DRAMTMG11_OFFSET, 0x7F1F031FU, 0x1107010EU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3136:	PSU_Mask_Write(DDRC_DRAMTMG12_OFFSET, 0x00030F1FU, 0x00020608U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3192:	PSU_Mask_Write(DDRC_ZQCTL0_OFFSET, 0xF7FF03FFU, 0x81000040U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3215:	PSU_Mask_Write(DDRC_ZQCTL1_OFFSET, 0x3FFFFFFFU, 0x020196DCU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3271:	PSU_Mask_Write(DDRC_DFITMG0_OFFSET, 0x1FBFBF3FU, 0x048B820BU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3316:	PSU_Mask_Write(DDRC_DFITMG1_OFFSET, 0xF31F0F0FU, 0x00030304U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3369:	PSU_Mask_Write(DDRC_DFILPCFG0_OFFSET, 0x0FF1F1F1U, 0x07000101U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3392:	PSU_Mask_Write(DDRC_DFILPCFG1_OFFSET, 0x000000F1U, 0x00000021U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3424:	PSU_Mask_Write(DDRC_DFIUPD0_OFFSET, 0xC3FF03FFU, 0x00400003U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3452:	PSU_Mask_Write(DDRC_DFIUPD1_OFFSET, 0x00FF00FFU, 0x00C800FFU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3474:	PSU_Mask_Write(DDRC_DFIMISC_OFFSET, 0x00000007U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3495:	PSU_Mask_Write(DDRC_DFITMG2_OFFSET, 0x00003F3FU, 0x00000909U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3523:	PSU_Mask_Write(DDRC_DBICTL_OFFSET, 0x00000007U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3538:	PSU_Mask_Write(DDRC_ADDRMAP0_OFFSET, 0x0000001FU, 0x0000001FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3565:	PSU_Mask_Write(DDRC_ADDRMAP1_OFFSET, 0x001F1F1FU, 0x001F0A0AU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3611:	PSU_Mask_Write(DDRC_ADDRMAP2_OFFSET, 0x0F0F0F0FU, 0x01010100U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3664:	PSU_Mask_Write(DDRC_ADDRMAP3_OFFSET, 0x0F0F0F0FU, 0x01010101U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3699:	PSU_Mask_Write(DDRC_ADDRMAP4_OFFSET, 0x00000F0FU, 0x00000F0FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3735:	PSU_Mask_Write(DDRC_ADDRMAP5_OFFSET, 0x0F0F0F0FU, 0x080F0808U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3775:	PSU_Mask_Write(DDRC_ADDRMAP6_OFFSET, 0x8F0F0F0FU, 0x0F080808U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3796:	PSU_Mask_Write(DDRC_ADDRMAP7_OFFSET, 0x00000F0FU, 0x00000F0FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3818:	PSU_Mask_Write(DDRC_ADDRMAP8_OFFSET, 0x00001F1FU, 0x00000801U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3855:	PSU_Mask_Write(DDRC_ADDRMAP9_OFFSET, 0x0F0F0F0FU, 0x08080808U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3892:	PSU_Mask_Write(DDRC_ADDRMAP10_OFFSET, 0x0F0F0F0FU, 0x08080808U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3908:	PSU_Mask_Write(DDRC_ADDRMAP11_OFFSET, 0x0000000FU, 0x00000008U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3955:	PSU_Mask_Write(DDRC_ODTCFG_OFFSET, 0x0F1F0F7CU, 0x06000600U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:3994:	PSU_Mask_Write(DDRC_ODTMAP_OFFSET, 0x00003333U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4056:	PSU_Mask_Write(DDRC_SCHED_OFFSET, 0x7FFF3F07U, 0x01002001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4077:	PSU_Mask_Write(DDRC_PERFLPR1_OFFSET, 0xFF00FFFFU, 0x08000040U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4098:	PSU_Mask_Write(DDRC_PERFWR1_OFFSET, 0xFF00FFFFU, 0x08000040U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4123:	PSU_Mask_Write(DDRC_DQMAP0_OFFSET, 0xFFFFFFFFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4148:	PSU_Mask_Write(DDRC_DQMAP1_OFFSET, 0xFFFFFFFFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4173:	PSU_Mask_Write(DDRC_DQMAP2_OFFSET, 0xFFFFFFFFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4198:	PSU_Mask_Write(DDRC_DQMAP3_OFFSET, 0xFFFFFFFFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4215:	PSU_Mask_Write(DDRC_DQMAP4_OFFSET, 0x0000FFFFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4232:	PSU_Mask_Write(DDRC_DQMAP5_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4252:	PSU_Mask_Write(DDRC_DBG0_OFFSET, 0x00000011U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4304:	PSU_Mask_Write(DDRC_DBGCMD_OFFSET, 0x80000033U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4318:	PSU_Mask_Write(DDRC_SWCTL_OFFSET, 0x00000001U, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4357:	PSU_Mask_Write(DDRC_PCCFG_OFFSET, 0x00000111U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4403:	PSU_Mask_Write(DDRC_PCFGR_0_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4445:	PSU_Mask_Write(DDRC_PCFGW_0_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4457:	PSU_Mask_Write(DDRC_PCTRL_0_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4490:	PSU_Mask_Write(DDRC_PCFGQOS0_0_OFFSET, 0x0033000FU, 0x0020000BU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4507:	PSU_Mask_Write(DDRC_PCFGQOS1_0_OFFSET, 0x07FF07FFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4553:	PSU_Mask_Write(DDRC_PCFGR_1_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4595:	PSU_Mask_Write(DDRC_PCFGW_1_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4607:	PSU_Mask_Write(DDRC_PCTRL_1_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4655:	PSU_Mask_Write(DDRC_PCFGQOS0_1_OFFSET, 0x03330F0FU, 0x02000B03U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4672:	PSU_Mask_Write(DDRC_PCFGQOS1_1_OFFSET, 0x07FF07FFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4718:	PSU_Mask_Write(DDRC_PCFGR_2_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4760:	PSU_Mask_Write(DDRC_PCFGW_2_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4772:	PSU_Mask_Write(DDRC_PCTRL_2_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4820:	PSU_Mask_Write(DDRC_PCFGQOS0_2_OFFSET, 0x03330F0FU, 0x02000B03U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4837:	PSU_Mask_Write(DDRC_PCFGQOS1_2_OFFSET, 0x07FF07FFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4883:	PSU_Mask_Write(DDRC_PCFGR_3_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4925:	PSU_Mask_Write(DDRC_PCFGW_3_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4937:	PSU_Mask_Write(DDRC_PCTRL_3_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4970:	PSU_Mask_Write(DDRC_PCFGQOS0_3_OFFSET, 0x0033000FU, 0x00100003U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:4987:	PSU_Mask_Write(DDRC_PCFGQOS1_3_OFFSET, 0x07FF07FFU, 0x0000004FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5014:	PSU_Mask_Write(DDRC_PCFGWQOS0_3_OFFSET, 0x0033000FU, 0x00100003U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5026:	PSU_Mask_Write(DDRC_PCFGWQOS1_3_OFFSET, 0x000007FFU, 0x0000004FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5072:	PSU_Mask_Write(DDRC_PCFGR_4_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5114:	PSU_Mask_Write(DDRC_PCFGW_4_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5126:	PSU_Mask_Write(DDRC_PCTRL_4_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5159:	PSU_Mask_Write(DDRC_PCFGQOS0_4_OFFSET, 0x0033000FU, 0x00100003U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5176:	PSU_Mask_Write(DDRC_PCFGQOS1_4_OFFSET, 0x07FF07FFU, 0x0000004FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5203:	PSU_Mask_Write(DDRC_PCFGWQOS0_4_OFFSET, 0x0033000FU, 0x00100003U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5215:	PSU_Mask_Write(DDRC_PCFGWQOS1_4_OFFSET, 0x000007FFU, 0x0000004FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5261:	PSU_Mask_Write(DDRC_PCFGR_5_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5303:	PSU_Mask_Write(DDRC_PCFGW_5_OFFSET, 0x000073FFU, 0x0000200FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5315:	PSU_Mask_Write(DDRC_PCTRL_5_OFFSET, 0x00000001U, 0x00000001U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5348:	PSU_Mask_Write(DDRC_PCFGQOS0_5_OFFSET, 0x0033000FU, 0x00100003U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5365:	PSU_Mask_Write(DDRC_PCFGQOS1_5_OFFSET, 0x07FF07FFU, 0x0000004FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5392:	PSU_Mask_Write(DDRC_PCFGWQOS0_5_OFFSET, 0x0033000FU, 0x00100003U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5404:	PSU_Mask_Write(DDRC_PCFGWQOS1_5_OFFSET, 0x000007FFU, 0x0000004FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5418:	PSU_Mask_Write(DDRC_SARBASE0_OFFSET, 0x000001FFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5434:	PSU_Mask_Write(DDRC_SARSIZE0_OFFSET, 0x000000FFU, 0x00000000U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5448:	PSU_Mask_Write(DDRC_SARBASE1_OFFSET, 0x000001FFU, 0x00000010U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5464:	PSU_Mask_Write(DDRC_SARSIZE1_OFFSET, 0x000000FFU, 0x0000000FU);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:5520:	PSU_Mask_Write(DDRC_DFITMG0_SHADOW_OFFSET, 0x1FBFBF3FU, 0x07828002U);
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:21987:    * Register : REQ_PWRUP_INT_EN @ 0XFFD80118
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:21990:    *  PSU_PMU_GLOBAL_REQ_PWRUP_INT_EN_PL                          1
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:21996:	PSU_Mask_Write(PMU_GLOBAL_REQ_PWRUP_INT_EN_OFFSET,
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22001:    * Register : REQ_PWRUP_TRIG @ 0XFFD80120
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22004:    *  PSU_PMU_GLOBAL_REQ_PWRUP_TRIG_PL                            1
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22010:	PSU_Mask_Write(PMU_GLOBAL_REQ_PWRUP_TRIG_OFFSET,
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22018:    * Register : REQ_PWRUP_STATUS @ 0XFFD80110
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22021:    *  PSU_PMU_GLOBAL_REQ_PWRUP_STATUS_PL                          1
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22024:	mask_pollOnValue(PMU_GLOBAL_REQ_PWRUP_STATUS_OFFSET,
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22214:		Xil_Out32(0xFD080004, 0x00040010);/*PIR*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22215:		Xil_Out32(0xFD080004, 0x00040011);/*PIR*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22226:		>> 31;/*PGSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22228:		>> 16;/*DX0GSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22229:		pll_locked &= (Xil_In32(0xFD0809E0) & 0x10000) >> 16 ; /*DX2GSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22231:		>> 16;/*DX4GSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22233:		>> 16;/*DX6GSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22270:	Xil_Out32(0xFD080004, 0x0004FE01); /*PUB_PIR*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22271:	regval = Xil_In32(0xFD080030); /*PUB_PGSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22273:		regval = Xil_In32(0xFD080030); /*PUB_PGSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22294:	Xil_Out32(0xFD080004, 0x00060001); /*PUB_PIR*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22295:	regval = Xil_In32(0xFD080030); /*PUB_PGSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22297:	/*PUB_PGSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22320:	Xil_Out32(0xFD080004, 0x0000C001); /*PUB_PIR*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22321:	regval = Xil_In32(0xFD080030); /*PUB_PGSR0*/
+/home/adarshpatil04/workspace/zcu102_platform/zynqmp_fsbl/psu_init.c:22323:	/*PUB_PGSR0*/

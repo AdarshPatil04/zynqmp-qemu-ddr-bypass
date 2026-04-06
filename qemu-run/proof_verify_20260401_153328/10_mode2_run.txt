@@ -1,0 +1,73 @@
+[LAUNCH] Cleaning up previous QEMU instances...
+[LAUNCH] Logs:
+  Backend : /home/adarshpatil04/workspace/qemu-run/qemu_backend_debug.log
+  Hooks   : /home/adarshpatil04/workspace/qemu-run/hooks.log
+  UART    : /home/adarshpatil04/workspace/qemu-run/uart0.log
+[LAUNCH] Starting PMU emulator...
+[LAUNCH] PMU started (PID=40906)
+[LAUNCH] Starting APU emulator (nor boot mode=2)...
+[LAUNCH] APU started (PID=40910)
+
+============================================
+  QEMU running. Press Ctrl+C to stop.
+============================================
+
+=== UART Output (tail -f /home/adarshpatil04/workspace/qemu-run/uart0.log) ===
+PMU Firmware 2025.2	Mar 14 2026   11:54:10
+PMU_ROM Version: xpbr-v8.1.0-0
+[QEMUDBG] Enter Stage1: XFsbl_Initialize
+[QEMUDBG] Enter XFsbl_HookPsuInit
+[QEMUDBG] Calling psu_init
+[QEMUDBG] psu_init returned 0x00000000
+Zynq MP First Stage Boot Loader 
+Release 2025.2   Mar 31 2026  -  03:34:18
+MultiBootOffset: 0x0
+Reset Mode	:	System Reset
+Platform: QEMU, Cluster ID 0x80000000
+Running on A53-0 (64-bit) Processor, Device Name: XCZUxxEG
+FMC VADJ Configuration Successful
+Board Configuration successful
+Processor Initialization Done 
+[QEMUDBG] Stage1 init status=0x00000000
+[QEMUDBG] Dummy probe r0=0x00000000 r1=0x00ED0201
+================= In Stage 2 ============ 
+QSPI 32 bit Boot Mode 
+QSPI is in Dual Parallel connection
+QSPI is using 4 bit bus
+FlashID=0x20 0xBB 0x20
+MICRON 512M Bits
+Multiboot Reg : 0x0 
+QSPI Reading Src 0x0, Dest FFFF0040, Length EC0
+.Image Header Table Offset 0x8C0 
+QSPI Reading Src 0x8C0, Dest FFFE1050, Length 40
+..*****Image Header Table Details******** 
+Boot Gen Ver: 0x1020000 
+No of Partitions: 0x2 
+Partition Header Address: 0x440 
+Partition Present Device: 0x0 
+QSPI Reading Src 0x1100, Dest FFFE1090, Length 40
+..QSPI Reading Src 0x1140, Dest FFFE10D0, Length 40
+..Initialization Success 
+======= In Stage 3, Partition No:1 ======= 
+UnEncrypted data Length: 0x2C12 
+Data word offset: 0x2C12 
+Total Data word length: 0x2C12 
+Destination Load Address: 0x0 
+Execution Address: 0x0 
+Data word offset: 0x11010 
+Partition Attributes: 0x117 
+QSPI Reading Src 0x44040, Dest 0, Length B048
+.Partition 1 Load Success 
+All Partitions Loaded 
+================= In Stage 4 ============ 
+Protection configuration applied
+Running Cpu Handoff address: 0x0, Exec State: 0
+Exit from FSBL 
+Hello World
+Successfully ran Hello World application
+[LAUNCH] Graceful shutdown...
+[LAUNCH] All QEMU processes stopped.
+[LAUNCH] Log files saved:
+  58 lines in /home/adarshpatil04/workspace/qemu-run/qemu_backend_debug.log
+  5 lines in /home/adarshpatil04/workspace/qemu-run/hooks.log
+  51 lines in /home/adarshpatil04/workspace/qemu-run/uart0.log

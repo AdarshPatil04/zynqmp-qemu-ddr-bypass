@@ -1,0 +1,30 @@
+9: *   CRF_APB PLL_STATUS   0xFD1A0044  => 0x3F  (APLL/DPLL/VPLL locked+stable)
+10: *   CRL_APB PLL_STATUS   0xFF5E0040  => 0x1B  (IOPLL/RPLL locked+stable)
+13: *   DDRC STAT             0xFD070004  => 0x01  (Normal operating mode)
+23: *   DDR PHY PIR           0xFD080004  (write-intercept, transitions PGSR0)
+24: *   DDR PHY PGSR0         0xFD080030  (read returns phase-dependent value)
+55:static void pll_log_atexit(void)
+58:        fprintf(pll_log_fp, "[PLL-BYPASS] Graceful shutdown (normal exit)\n");
+59:        fflush(pll_log_fp);
+60:        fclose(pll_log_fp);
+69:                "[PLL-BYPASS] Graceful shutdown (signal %d)\n", signum);
+70:        fflush(pll_log_fp);
+71:        fclose(pll_log_fp);
+83:        pll_log_fp = fopen(PLL_LOG_PATH, "a");
+88:            signal(SIGINT,  pll_log_close);
+89:            signal(SIGTERM, pll_log_close);
+91:            signal(SIGHUP,  pll_log_close);
+92:            atexit(pll_log_atexit);
+100:    fflush(pll_log_fp);
+116:    { 0xFD1A0044, 4, 0x0000003F, "CRF_PLL_STATUS"      },
+118:    { 0xFF5E0040, 4, 0x0000001B, "CRL_PLL_STATUS"      },
+125:    { 0xFD4023E4, 4, 0x00000011, "SERDES_L0_PLL"       },
+130:    { 0xFD070004, 4, 0x00000001, "DDRC_STAT"           },
+208:            (unsigned long)(0xFD080030 + offset), pgsr0_current);
+217:            (unsigned long)(0xFD080030 + offset), (unsigned long)value);
+230:            (unsigned long)(0xFD080004 + offset), pir_stored);
+271:            (unsigned long)(0xFD080004 + offset), val,
+319:    memory_region_add_subregion_overlap(sysmem, 0xFD080004,
+321:    pll_log("[PLL-BYPASS] Mapped DDR_PIR                @ 0xFD080004  "
+326:    memory_region_add_subregion_overlap(sysmem, 0xFD080030,
+328:    pll_log("[PLL-BYPASS] Mapped DDR_PGSR0              @ 0xFD080030  "

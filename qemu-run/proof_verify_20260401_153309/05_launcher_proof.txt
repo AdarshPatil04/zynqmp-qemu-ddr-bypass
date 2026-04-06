@@ -1,0 +1,22 @@
+14:#   ./run_custom_qemu.sh --no-gdb # Run without waiting for GDB
+32:FLASH_LO=$WD/flash_parallel_lo.bin
+33:FLASH_HI=$WD/flash_parallel_hi.bin
+49:  ./run_custom_qemu.sh [--no-gdb] [--boot-mode <num>] [--nor|--sd]
+52:  --no-gdb           Run without freezing CPU for GDB
+53:  --boot-mode <num>  QEMU boot mode number (default: 1)
+54:  --nor              Use NOR flash image (dual-parallel QSPI, if=mtd)
+55:  --sd               Use SD image (qemu_sd.img, if=sd,index=1)
+59:regenerate_parallel_flash_images() {
+67:    python3 - "$BOOT_BIN" "$FLASH_LO" "$FLASH_HI" "$chip_size_bytes" <<'PY'
+97:        --no-gdb) WAIT_GDB=false ;;
+98:        --nor) BOOT_DEVICE="nor" ;;
+99:        --sd) BOOT_DEVICE="sd" ;;
+109:        --boot-mode)
+112:                echo "[ERROR] --boot-mode requires a numeric value"
+122:    echo "[ERROR] Invalid --boot-mode '$BOOT_MODE' (must be numeric)"
+138:    if [ ! -f "$FLASH_LO" ] || [ ! -f "$FLASH_HI" ] ||
+139:       [ "$BOOT_BIN" -nt "$FLASH_LO" ] || [ "$BOOT_BIN" -nt "$FLASH_HI" ]; then
+141:        regenerate_parallel_flash_images
+243:    APU_ARGS+=( -drive "file=$FLASH_LO,if=mtd,format=raw,index=0" )
+244:    APU_ARGS+=( -drive "file=$FLASH_HI,if=mtd,format=raw,index=1" )
+248:    -boot "mode=$BOOT_MODE"

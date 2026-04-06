@@ -1,0 +1,21 @@
+# QEMU dumps
+qemu-run/qemu-memory*
+qemu-run/*.img
+
+# Flash files
+qemu-run/flash*.bin
+
+# Logs
+qemu-run/*.log
+
+# Eclipse/Vitis
+.metadata/
+**/.metadata/
+
+# Build outputs
+*.elf
+*.bin
+*.o
+
+# Temp
+*.tmp

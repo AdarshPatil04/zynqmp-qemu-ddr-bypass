@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="ASCII"?>
+<systemproject:SystemProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdsproject="http://www.xilinx.com/sdsproject" xmlns:systemproject="http://www.xilinx.com/systemproject" name="pmufw_system" platform="/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm" platformUID="xilinx:zcu102::0.0(custom)" sysConfig="zcu102_platform" runtime="C/C++">
+  <configuration name="Debug" id="com.xilinx.sdx.system.managedbuilder.debugConfiguration.1623957980">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="pmufw" domainName="pmu_domain" domainPrettyName="pmu_domain" appBuildConfig="Debug"/>
+      <options xsi:type="sdsproject:Option" gensdcard="true" dmclkid="0"/>
+    </configBuildOptions>
+    <lastBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="pmufw" domainName="pmu_domain" domainPrettyName="pmu_domain" appBuildConfig="Debug"/>
+      <options xsi:type="sdsproject:Option" gensdcard="true" dmclkid="0"/>
+    </lastBuildOptions>
+  </configuration>
+  <configuration name="Release" id="com.xilinx.sdx.system.managedbuilder.releaseConfiguration.28231182">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="pmufw" domainName="pmu_domain" domainPrettyName="pmu_domain" appBuildConfig="Release"/>
+      <options xsi:type="sdsproject:Option" gensdcard="true" dmclkid="0"/>
+    </configBuildOptions>
+  </configuration>
+</systemproject:SystemProject>

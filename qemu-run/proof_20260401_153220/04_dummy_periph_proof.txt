@@ -1,0 +1,12 @@
+6: *   - Graceful shutdown via SIGINT/SIGTERM (fclose)
+28:static void dummy_log_atexit(void)
+32:        fflush(log_fp);
+33:        fclose(log_fp);
+43:        fflush(log_fp);
+44:        fclose(log_fp);
+55:        log_fp = fopen(LOG_FILE, "a");
+60:            signal(SIGINT,  dummy_close_log);
+61:            signal(SIGTERM, dummy_close_log);
+63:            signal(SIGHUP,  dummy_close_log);
+64:            atexit(dummy_log_atexit);
+72:    fflush(log_fp);

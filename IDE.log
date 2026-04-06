@@ -1,0 +1,122 @@
+17:16:56 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+17:16:56 INFO  : Registering command handlers for Vitis TCF services
+17:17:00 INFO  : Platform repository initialization has completed.
+17:17:02 INFO  : Result from executing command 'getProjects': zcu102_platform
+17:17:02 INFO  : Result from executing command 'getPlatforms': vek385_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vek385_base/vek385_base.xpfm;vrk160_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vrk160_base/vrk160_base.xpfm;xilinx_kv260_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_kv260_base_202520_1/xilinx_kv260_base_202520_1.xpfm;xilinx_vck190_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_202520_1/xilinx_vck190_base_202520_1.xpfm;xilinx_vck190_base_dfx_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_dfx_202520_1/xilinx_vck190_base_dfx_202520_1.xpfm;xilinx_vek280_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vek280_base_202520_1/xilinx_vek280_base_202520_1.xpfm;xilinx_vmk180_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vmk180_base_202520_1/xilinx_vmk180_base_202520_1.xpfm
+17:17:06 INFO  : Result from executing command 'getProjects': zcu102_platform
+17:17:06 INFO  : Result from executing command 'getPlatforms': vek385_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vek385_base/vek385_base.xpfm;vrk160_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vrk160_base/vrk160_base.xpfm;xilinx_kv260_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_kv260_base_202520_1/xilinx_kv260_base_202520_1.xpfm;xilinx_vck190_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_202520_1/xilinx_vck190_base_202520_1.xpfm;xilinx_vck190_base_dfx_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_dfx_202520_1/xilinx_vck190_base_dfx_202520_1.xpfm;xilinx_vek280_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vek280_base_202520_1/xilinx_vek280_base_202520_1.xpfm;xilinx_vmk180_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vmk180_base_202520_1/xilinx_vmk180_base_202520_1.xpfm;zcu102_platform|/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm
+17:17:07 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:17:07 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:17:07 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:17:17 ERROR : Error from executing command 'createAppFromPlatform': Specified template name 'Zynq MP FSBL' is not valid for configuration. Reason: These libraries which FSBL requires are missing in Board Support Package: xilffs xilsecure xilpm. List of valid names are Hello World, Empty Application(C), Zynq MP DRAM tests, Memory Tests, Peripheral Tests, Dhrystone.
+17:20:16 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+17:20:17 INFO  : Registering command handlers for Vitis TCF services
+17:20:21 INFO  : Platform repository initialization has completed.
+17:20:21 INFO  : Result from executing command 'getProjects': zcu102_platform
+17:20:21 INFO  : Result from executing command 'getPlatforms': vek385_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vek385_base/vek385_base.xpfm;vrk160_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vrk160_base/vrk160_base.xpfm;xilinx_kv260_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_kv260_base_202520_1/xilinx_kv260_base_202520_1.xpfm;xilinx_vck190_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_202520_1/xilinx_vck190_base_202520_1.xpfm;xilinx_vck190_base_dfx_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_dfx_202520_1/xilinx_vck190_base_dfx_202520_1.xpfm;xilinx_vek280_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vek280_base_202520_1/xilinx_vek280_base_202520_1.xpfm;xilinx_vmk180_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vmk180_base_202520_1/xilinx_vmk180_base_202520_1.xpfm;zcu102_platform|/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm
+17:20:25 INFO  : Result from executing command 'getProjects': zcu102_platform
+17:20:25 INFO  : Result from executing command 'getPlatforms': vek385_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vek385_base/vek385_base.xpfm;vrk160_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vrk160_base/vrk160_base.xpfm;xilinx_kv260_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_kv260_base_202520_1/xilinx_kv260_base_202520_1.xpfm;xilinx_vck190_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_202520_1/xilinx_vck190_base_202520_1.xpfm;xilinx_vck190_base_dfx_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_dfx_202520_1/xilinx_vck190_base_dfx_202520_1.xpfm;xilinx_vek280_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vek280_base_202520_1/xilinx_vek280_base_202520_1.xpfm;xilinx_vmk180_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vmk180_base_202520_1/xilinx_vmk180_base_202520_1.xpfm;zcu102_platform|/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm
+17:21:52 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+17:21:52 INFO  : Registering command handlers for Vitis TCF services
+17:21:56 INFO  : Platform repository initialization has completed.
+17:21:56 INFO  : Result from executing command 'getProjects': zcu102_platform
+17:21:56 INFO  : Result from executing command 'getPlatforms': vek385_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vek385_base/vek385_base.xpfm;vrk160_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vrk160_base/vrk160_base.xpfm;xilinx_kv260_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_kv260_base_202520_1/xilinx_kv260_base_202520_1.xpfm;xilinx_vck190_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_202520_1/xilinx_vck190_base_202520_1.xpfm;xilinx_vck190_base_dfx_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_dfx_202520_1/xilinx_vck190_base_dfx_202520_1.xpfm;xilinx_vek280_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vek280_base_202520_1/xilinx_vek280_base_202520_1.xpfm;xilinx_vmk180_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vmk180_base_202520_1/xilinx_vmk180_base_202520_1.xpfm;zcu102_platform|/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm
+17:22:00 INFO  : Result from executing command 'getProjects': zcu102_platform
+17:22:00 INFO  : Result from executing command 'getPlatforms': vek385_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vek385_base/vek385_base.xpfm;vrk160_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vrk160_base/vrk160_base.xpfm;xilinx_kv260_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_kv260_base_202520_1/xilinx_kv260_base_202520_1.xpfm;xilinx_vck190_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_202520_1/xilinx_vck190_base_202520_1.xpfm;xilinx_vck190_base_dfx_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_dfx_202520_1/xilinx_vck190_base_dfx_202520_1.xpfm;xilinx_vek280_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vek280_base_202520_1/xilinx_vek280_base_202520_1.xpfm;xilinx_vmk180_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vmk180_base_202520_1/xilinx_vmk180_base_202520_1.xpfm;zcu102_platform|/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm
+17:23:05 INFO  : Result from executing command 'getProjects': zcu102_platform
+17:23:05 INFO  : Result from executing command 'getPlatforms': vek385_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vek385_base/vek385_base.xpfm;vrk160_base|/opt/Xilinx/2025.2/Vitis/base_platforms/vrk160_base/vrk160_base.xpfm;xilinx_kv260_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_kv260_base_202520_1/xilinx_kv260_base_202520_1.xpfm;xilinx_vck190_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_202520_1/xilinx_vck190_base_202520_1.xpfm;xilinx_vck190_base_dfx_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vck190_base_dfx_202520_1/xilinx_vck190_base_dfx_202520_1.xpfm;xilinx_vek280_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vek280_base_202520_1/xilinx_vek280_base_202520_1.xpfm;xilinx_vmk180_base_202520_1|/opt/Xilinx/2025.2/Vitis/base_platforms/xilinx_vmk180_base_202520_1/xilinx_vmk180_base_202520_1.xpfm;zcu102_platform|/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm
+17:23:05 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:05 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:05 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:11 INFO  : plnx-install-location is set to ''
+17:23:13 INFO  : Successfully done query RDI_DATADIR 
+17:23:15 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:15 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:15 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:17 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:17 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:17 INFO  : Result from executing command 'reportPlatform': {zcu102_platform={pmu_domain={Os=standalone, DomainName=pmu_domain, CpuType=psu_pmu_0, CpuInstance=psu_pmu_0}, fsbl_domain={Os=standalone, DomainName=fsbl_domain, CpuType=cortex-a53, CpuInstance=psu_cortexa53_0}}}
+17:23:43 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+17:24:01 INFO  : Checking for BSP changes to sync application flags for project 'pmufw'...
+17:24:18 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+23:45:28 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+23:45:29 INFO  : Registering command handlers for Vitis TCF services
+23:45:33 INFO  : plnx-install-location is set to ''
+23:45:35 INFO  : Platform repository initialization has completed.
+23:46:18 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+23:48:47 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+23:48:47 INFO  : Registering command handlers for Vitis TCF services
+23:48:50 INFO  : plnx-install-location is set to ''
+23:48:52 INFO  : Platform repository initialization has completed.
+23:49:27 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+23:50:37 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+23:50:37 INFO  : Registering command handlers for Vitis TCF services
+23:50:40 INFO  : plnx-install-location is set to ''
+23:50:42 INFO  : Platform repository initialization has completed.
+23:51:20 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+11:51:21 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+11:51:21 INFO  : Registering command handlers for Vitis TCF services
+11:51:24 INFO  : plnx-install-location is set to ''
+11:51:26 INFO  : Platform repository initialization has completed.
+11:52:02 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+12:39:19 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+12:39:20 INFO  : Registering command handlers for Vitis TCF services
+12:39:23 INFO  : plnx-install-location is set to ''
+12:39:24 INFO  : Platform repository initialization has completed.
+12:40:04 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+13:12:17 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+13:12:18 INFO  : Registering command handlers for Vitis TCF services
+13:12:20 INFO  : plnx-install-location is set to ''
+13:12:22 INFO  : Platform repository initialization has completed.
+13:12:56 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+13:18:40 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+13:18:40 INFO  : Registering command handlers for Vitis TCF services
+13:18:43 INFO  : Platform repository initialization has completed.
+09:21:33 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+09:21:34 INFO  : Registering command handlers for Vitis TCF services
+09:21:37 INFO  : plnx-install-location is set to ''
+09:21:38 INFO  : Platform repository initialization has completed.
+09:23:12 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+11:44:42 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+11:44:42 INFO  : Registering command handlers for Vitis TCF services
+11:44:45 INFO  : plnx-install-location is set to ''
+11:44:47 INFO  : Platform repository initialization has completed.
+11:45:27 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+11:51:03 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+11:51:04 INFO  : Registering command handlers for Vitis TCF services
+11:51:06 INFO  : plnx-install-location is set to ''
+11:51:08 INFO  : Platform repository initialization has completed.
+11:51:44 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+11:57:16 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+11:57:16 INFO  : Registering command handlers for Vitis TCF services
+11:57:19 INFO  : plnx-install-location is set to ''
+11:57:20 INFO  : Platform repository initialization has completed.
+11:57:52 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+12:01:20 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+12:01:21 INFO  : Registering command handlers for Vitis TCF services
+12:01:23 INFO  : plnx-install-location is set to ''
+12:01:25 INFO  : Platform repository initialization has completed.
+12:01:56 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+12:07:14 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+12:07:14 INFO  : Registering command handlers for Vitis TCF services
+12:07:18 INFO  : plnx-install-location is set to ''
+12:07:20 INFO  : Platform repository initialization has completed.
+12:07:57 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+12:22:21 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+12:22:21 INFO  : Registering command handlers for Vitis TCF services
+12:22:23 INFO  : plnx-install-location is set to ''
+12:22:25 INFO  : Platform repository initialization has completed.
+12:22:57 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+09:16:52 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+09:16:53 INFO  : Registering command handlers for Vitis TCF services
+09:16:56 INFO  : plnx-install-location is set to ''
+09:16:57 INFO  : Platform repository initialization has completed.
+09:17:39 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+09:24:47 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+09:24:47 INFO  : Registering command handlers for Vitis TCF services
+09:24:50 INFO  : plnx-install-location is set to ''
+09:24:52 INFO  : Platform repository initialization has completed.
+09:25:27 INFO  : Checking for BSP changes to sync application flags for project 'fsbl'...
+09:39:25 DEBUG : Logs will be stored at '/home/adarshpatil04/workspace/IDE.log'.
+09:39:26 INFO  : Registering command handlers for Vitis TCF services
+09:39:29 INFO  : Platform repository initialization has completed.

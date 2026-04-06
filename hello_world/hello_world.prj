@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="hello_world" location="/home/adarshpatil04/workspace/hello_world" platform="/home/adarshpatil04/workspace/zcu102_platform/export/zcu102_platform/zcu102_platform.xpfm" platformUID="xilinx:zcu102::0.0(custom)" systemProject="hello_world_system" sysConfig="zcu102_platform" runtime="C/C++" cpu="fsbl_domain" cpuInstance="psu_cortexa53_0" os="standalone" mssSignature="6748e16b118d3777c2e6983c40142138">
+  <configuration name="Debug" id="xilinx.gnu.arm.a53.exe.debug.886408694">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.arm.a53.exe.release.1550251489" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>
